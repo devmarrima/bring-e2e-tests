@@ -113,7 +113,7 @@ class DetalheVagaPage:
             (By.XPATH,
              "//button[contains(., 'Candidatar-se')] | //a[contains(., 'Candidatar-se')]")
         ))
-        _pause()
+        time.sleep(2)
 
     def url_candidatura(self):
         try:
@@ -130,9 +130,9 @@ class DetalheVagaPage:
              "//button[contains(., 'Candidatar-se')] | //a[contains(., 'Candidatar-se')]")
         ))
         self.driver.execute_script("arguments[0].scrollIntoView({block:'center'});", btn)
-        _pause()
+        time.sleep(1.5)
         self.driver.execute_script("arguments[0].click();", btn)
-        _pause()
+        time.sleep(2)
 
         abas_depois = set(self.driver.window_handles)
         nova_aba = abas_depois - abas_antes

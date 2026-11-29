@@ -9,7 +9,7 @@ from selenium.webdriver.chrome.options import Options
 load_dotenv()
 
 BASE_URL   = os.getenv("BASE_URL", "https://staging.bringnew.com.br")
-EMAIL      = os.getenv("EMAIL")
+EMAIL      = "teste@teste.com"
 PASSWORD   = os.getenv("PASSWORD")
 STEP_DELAY = 0.5
 
